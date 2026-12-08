@@ -1,0 +1,95 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#143528"/>
+      <stop offset="1" stop-color="#081a13"/>
+    </linearGradient>
+    <linearGradient id="body" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#ef3340"/>
+      <stop offset="1" stop-color="#a3141f"/>
+    </linearGradient>
+    <radialGradient id="glow" cx="0.5" cy="0.5" r="0.5">
+      <stop offset="0" stop-color="#ffd86b" stop-opacity=".9"/>
+      <stop offset="1" stop-color="#ffd86b" stop-opacity="0"/>
+    </radialGradient>
+  <clipPath id="r"><rect width="512" height="512" rx="112"/></clipPath>
+  </defs>
+  <g clip-path="url(#r)">
+  <rect width="512" height="512" rx="112" fill="url(#bg)"/>
+
+  <!-- festoon lights -->
+  <path d="M-10 86 Q128 160 256 112 Q384 64 522 132" fill="none" stroke="#2c1d14" stroke-width="5"/>
+  <g>
+    <circle cx="40" cy="108" r="26" fill="url(#glow)"/><circle cx="40" cy="108" r="9" fill="#ffe27a"/>
+    <circle cx="110" cy="132" r="26" fill="url(#glow)"/><circle cx="110" cy="132" r="9" fill="#ff7b6e"/>
+    <circle cx="180" cy="134" r="26" fill="url(#glow)"/><circle cx="180" cy="134" r="9" fill="#ffe27a"/>
+    <circle cx="256" cy="113" r="26" fill="url(#glow)"/><circle cx="256" cy="113" r="9" fill="#7ef08f"/>
+    <circle cx="332" cy="92" r="26" fill="url(#glow)"/><circle cx="332" cy="92" r="9" fill="#ffe27a"/>
+    <circle cx="404" cy="90" r="26" fill="url(#glow)"/><circle cx="404" cy="90" r="9" fill="#ff7b6e"/>
+    <circle cx="472" cy="112" r="26" fill="url(#glow)"/><circle cx="472" cy="112" r="9" fill="#ffe27a"/>
+  </g>
+
+  <!-- road -->
+  <rect x="0" y="392" width="512" height="120" fill="#0a1510"/>
+  <g fill="#f6c02c" opacity=".85">
+    <rect x="30" y="440" width="70" height="12" rx="6"/>
+    <rect x="160" y="440" width="70" height="12" rx="6"/>
+    <rect x="290" y="440" width="70" height="12" rx="6"/>
+    <rect x="420" y="440" width="70" height="12" rx="6"/>
+  </g>
+  <!-- speed lines -->
+  <g stroke="#f6ead2" stroke-width="10" stroke-linecap="round" opacity=".55">
+    <line x1="22" y1="262" x2="72" y2="262"/>
+    <line x1="10" y1="306" x2="80" y2="306"/>
+    <line x1="30" y1="350" x2="74" y2="350"/>
+  </g>
+
+  <!-- truck shadow -->
+  <ellipse cx="270" cy="404" rx="190" ry="16" fill="#000" opacity=".45"/>
+
+  <!-- truck body -->
+  <path d="M96 196 h236 a14 14 0 0 1 14 14 v186 h-250 a14 14 0 0 1 -14 -14 v-172 a14 14 0 0 1 14 -14z" fill="url(#body)" stroke="#f6ead2" stroke-width="7"/>
+  <!-- cab -->
+  <path d="M346 250 h56 q22 0 34 22 l26 50 q6 12 6 24 v36 a14 14 0 0 1 -14 14 h-108z" fill="url(#body)" stroke="#f6ead2" stroke-width="7"/>
+  <path d="M362 266 h40 q12 0 18 12 l20 40 h-78z" fill="#9fd8e8" stroke="#f6ead2" stroke-width="5"/>
+  <circle cx="452" cy="356" r="9" fill="#ffe27a"/>
+
+  <!-- serving window -->
+  <rect x="116" y="236" width="196" height="84" rx="8" fill="#ffd86b"/>
+  <rect x="116" y="236" width="196" height="84" rx="8" fill="none" stroke="#f6ead2" stroke-width="5"/>
+  <!-- food silhouettes in window: burger, fries, cup -->
+  <g>
+    <path d="M140 302 a28 22 0 0 1 56 0z" fill="#c9781f"/>
+    <rect x="138" y="302" width="60" height="7" rx="3" fill="#3f8f2c"/>
+    <rect x="140" y="309" width="56" height="9" rx="4" fill="#6b2f17"/>
+    <path d="M222 318 l6 -38 h32 l6 38z" fill="#d71f2b"/>
+    <g fill="#f6c02c"><rect x="228" y="262" width="6" height="22"/><rect x="238" y="256" width="6" height="26"/><rect x="248" y="260" width="6" height="22"/><rect x="256" y="265" width="5" height="18"/></g>
+    <path d="M276 278 h26 l-4 40 h-18z" fill="#f6ead2"/>
+    <rect x="272" y="272" width="34" height="8" rx="3" fill="#d71f2b"/>
+  </g>
+
+  <!-- awning -->
+  <g stroke="#f6ead2" stroke-width="5" stroke-linejoin="round">
+    <path d="M104 212 h228 l14 34 h-256z" fill="#f6ead2"/>
+    <path d="M90 246 q16 22 32 0 q16 22 32 0 q16 22 32 0 q16 22 32 0 q16 22 32 0 q16 22 32 0 q16 22 32 0 q16 22 32 0" fill="#f6c02c" stroke="#f6ead2"/>
+  </g>
+  <g fill="#d71f2b">
+    <path d="M120 212 h28 l-6 34 h-32z"/>
+    <path d="M176 212 h28 l-2 34 h-32z"/>
+    <path d="M232 212 h28 l2 34 h-32z"/>
+    <path d="M288 212 h28 l6 34 h-32z"/>
+  </g>
+
+  <!-- sign on roof -->
+  <rect x="140" y="146" width="160" height="44" rx="12" fill="#f6c02c" stroke="#f6ead2" stroke-width="5"/>
+  <text x="220" y="178" text-anchor="middle" font-family="Oswald, 'DejaVu Sans Condensed', Arial Narrow, sans-serif" font-weight="700" font-size="30" fill="#1a1310">RUSH</text>
+
+  <!-- wheels -->
+  <g>
+    <circle cx="166" cy="396" r="40" fill="#1a1310" stroke="#f6ead2" stroke-width="7"/>
+    <circle cx="166" cy="396" r="15" fill="#f6c02c"/>
+    <circle cx="390" cy="396" r="40" fill="#1a1310" stroke="#f6ead2" stroke-width="7"/>
+    <circle cx="390" cy="396" r="15" fill="#f6c02c"/>
+  </g>
+  </g>
+</svg>
